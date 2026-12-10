@@ -1,0 +1,112 @@
+{
+ "name": "V2-guide",
+ "description": "Guide-layout Kolam-Knot Coupled Resonator Antenna (V2): four alpha-loop lobes on the board centre lines (knot rotated so rings, feed and DGS crescents are aligned), double bands with weave cuts (g_couple), offset complementary DGS, partial ground L_gnd. Geometry: kolam_v2.py. Tuned with opt_v2guide.py (pattern search, openEMS 0.5 mm mesh), verified on a 0.25 mm mesh (final_v2/V2G_verify_*).",
+ "params_mm": {
+  "W_f": 5.0,
+  "W_trace": 2.388,
+  "R_curve": 8.75,
+  "L_center": 10.25,
+  "s_band": 2.988,
+  "g_couple": 0.823,
+  "W_slot": 3.5,
+  "R_dgs": 10.0,
+  "L_dgs": 12.0,
+  "dgs_offset": 0.0,
+  "L_gnd": 13.0
+ },
+ "verified": {
+  "mesh_mm": 0.25,
+  "far_field": [
+   {
+    "f_GHz": 2.4,
+    "directivity_dBi": 2.71,
+    "rad_efficiency_pct": 90.9,
+    "gain_dBi": 2.29,
+    "realized_gain_dBi": 2.21
+   },
+   {
+    "f_GHz": 2.44,
+    "directivity_dBi": 2.76,
+    "rad_efficiency_pct": 90.9,
+    "gain_dBi": 2.35,
+    "realized_gain_dBi": 2.32
+   },
+   {
+    "f_GHz": 2.48,
+    "directivity_dBi": 2.82,
+    "rad_efficiency_pct": 90.8,
+    "gain_dBi": 2.41,
+    "realized_gain_dBi": 2.4
+   }
+  ],
+  "band_GHz": [
+   2.287,
+   2.712
+  ],
+  "bw_MHz": 425,
+  "worst_dB": -17.13,
+  "S11_at_2p44_dB": -21.75,
+  "f_min_GHz": 2.4967,
+  "S11_min_dB": -33.35,
+  "Zin_at_2p44_ohm": [
+   48.0,
+   7.8
+  ]
+ },
+ "full_ground_comparison": {
+  "mesh_mm": 0.5,
+  "note": "Same dimensions with the guide's full ground (L_gnd = 0): no -10 dB band.",
+  "S11_min_dB": -3.5,
+  "f_min_GHz": 2.66,
+  "worst_in_ISM_dB": -1.51
+ },
+ "tolerance_0p5mm_mesh": {
+  "note": "0.5 mm mesh; changes below the mesh step can partly snap to the same grid.",
+  "variants": {
+   "g_couple-0.1": {
+    "worst_in_ISM_dB": -22.51,
+    "band_GHz": [
+     2.22,
+     2.6533
+    ]
+   },
+   "g_couple+0.1": {
+    "worst_in_ISM_dB": -21.92,
+    "band_GHz": [
+     2.2467,
+     2.675
+    ]
+   },
+   "W_trace-0.05": {
+    "worst_in_ISM_dB": -24.13,
+    "band_GHz": [
+     2.2333,
+     2.665
+    ]
+   },
+   "W_trace+0.05": {
+    "worst_in_ISM_dB": -22.19,
+    "band_GHz": [
+     2.2417,
+     2.67
+    ]
+   },
+   "R_curve-0.1": {
+    "worst_in_ISM_dB": -24.22,
+    "band_GHz": [
+     2.2333,
+     2.6767
+    ]
+   },
+   "R_curve+0.1": {
+    "worst_in_ISM_dB": -23.32,
+    "band_GHz": [
+     2.2267,
+     2.6517
+    ]
+   }
+  },
+  "all_cover_ISM": true,
+  "worst_dB": -21.92
+ }
+}

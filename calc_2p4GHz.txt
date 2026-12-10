@@ -1,0 +1,14 @@
+Design frequency            : 2.400 GHz  (free-space wavelength 124.9 mm)
+Substrate                   : FR-4, er = 4.4, h = 1.60 mm
+--- Stage 1: reference circular patch ---
+Patch radius a              : 16.95 mm  (diameter 33.90 mm)
+Patch area                  : 903 mm^2
+--- Feed ---
+50-ohm line width W_f       : 3.08 mm  (check Z0 = 50.0 ohm)
+Guided wavelength (feed)    : 68.4 mm, quarter-wave = 17.1 mm
+--- Kolam trace resonators (W_trace = 1.5 mm) ---
+Trace Z0                    : 73.3 ohm, eeff = 3.16
+Guided wavelength (trace)   : 70.3 mm
+Half-wave resonator length  : 35.1 mm  (target length of each coupled arm)
+Full-wave loop length       : 70.3 mm  (target perimeter of the continuous kolam path)
+Suggested substrate size    : 45 x 45 mm  (about 0.36 lambda0, to be optimized)
